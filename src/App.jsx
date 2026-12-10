@@ -2037,6 +2037,17 @@ function SquareMedtechNavbarLogo({ className = "h-7 w-auto sm:h-8" }) {
   return <img src={processedSrc} alt="SQUARE MEDTECH" className={`${className} object-contain`} />;
 }
 
+
+function SquareMedtrustNavbarLogo({ className = "h-7 w-auto sm:h-8" }) {
+  return (
+    <img
+      src="/logos/square-medtrust.png"
+      alt="SQUARE MEDTRUST"
+      className={`${className} object-contain`}
+    />
+  );
+}
+
 function HeartbeatDivider({ bg = "bg-white" }) {
   return (
     <div className={`relative flex h-9 w-full items-center justify-center overflow-hidden ${bg}`} aria-hidden="true">
@@ -2445,7 +2456,7 @@ function NavbarAndHero({ lang, setLang, t, onNavigate }) {
               }}
               className="flex shrink-0 items-center"
             >
-              <SquareMedtechNavbarLogo className="h-7 w-auto sm:h-8" />
+              <SquareMedtrustNavbarLogo className="h-7 w-auto sm:h-8" />
             </a>
 
             <ul className="hidden items-center gap-5 lg:flex">
@@ -3675,6 +3686,8 @@ const OFFICIAL_WEBSITES = [
   { label: "www.squaremedtrust.com", url: "https://www.squaremedtrust.com" },
   { label: "www.squareadvisory.com", url: "https://www.squareadvisory.com" },
   { label: "www.jnlsmt.org", url: "https://www.jnlsmt.org" },
+  { label: "www.squareedutrust.com", url: "https://www.squareedutrust.com" },
+  { label: "www.greatesquare.com", url: "https://www.greatesquare.com" },
 ];
 
 
@@ -3919,4 +3932,4 @@ export default function App() {
       </a>
     </div>
   );
-}
+} 
