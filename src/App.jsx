@@ -3637,6 +3637,47 @@ function InternationalDoctorsCareSection({ t }) {
 }
 
 /* ---------- 6. Official Website Footer ---------- */
+const OFFICIAL_WEBSITES = [
+  { label: "www.squaremedtech.com", url: "https://www.squaremedtech.com" },
+  { label: "www.squaremedtrust.com", url: "https://www.squaremedtrust.com" },
+  { label: "www.squareadvisory.com", url: "https://www.squareadvisory.com" },
+  { label: "www.jnlsmt.org", url: "https://www.jnlsmt.org" },
+];
+
+const SOCIAL_LINKS = [
+  {
+    name: "Facebook",
+    label: "Square MedTrust",
+    url: "https://www.facebook.com/profile.php?id=61580150999977",
+    icon: (
+      <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#1877F2] text-white">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.29-1.73 1.76-1.73z" />
+        </svg>
+      </span>
+    ),
+  },
+  {
+    name: "YouTube",
+    label: "@SQUAREMEDTRUST",
+    url: "https://www.youtube.com/@SQUAREMEDTRUST",
+    icon: (
+      <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#FF0000] text-white">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+        </svg>
+      </span>
+    ),
+  },
+  // Notun social link add korte chaile nicher moto ekta object add korun:
+  // {
+  //   name: "LinkedIn",
+  //   label: "Square MedTech",
+  //   url: "https://www.linkedin.com/company/...",
+  //   icon: <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#0A66C2] text-white">...</span>,
+  // },
+];
+
 function OfficialFooter({ t }) {
   const [emailInput, setEmailInput] = useState("");
 
@@ -3662,7 +3703,8 @@ function OfficialFooter({ t }) {
       </svg>
 
       <div className="relative mx-auto max-w-7xl px-4 py-11 sm:px-8 sm:py-14">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-[1.1fr_1.3fr_0.9fr_1.2fr]">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-[1.05fr_1.3fr_0.95fr_1.2fr]">
+          {/* Column 1: Brand & About */}
           <div>
             <SquareMedtechNavbarLogo className="h-9 w-auto" />
             <p className="mt-4 text-xs font-extrabold uppercase leading-relaxed tracking-wider text-slate-200">
@@ -3673,29 +3715,41 @@ function OfficialFooter({ t }) {
             </p>
           </div>
 
+          {/* Column 2: Offices & Contact */}
           <div>
             <h3 className="text-base font-extrabold text-white">{t.footerOffices}</h3>
             <ul className="mt-3.5 space-y-2.5 text-xs leading-relaxed text-slate-200">
               <li className="flex items-center gap-2.5">
-                <span className="text-sky-400">📞</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" strokeWidth="2" className="shrink-0">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
                 <a href="tel:+8619811976744" className="font-bold hover:text-sky-300">
                   +86 19811976744
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
-                <span className="text-sky-400">✉️</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" strokeWidth="2" className="shrink-0">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
                 <a href="mailto:product@squaremedtech.com" className="font-bold hover:text-sky-300">
                   product@squaremedtech.com
                 </a>
               </li>
               <li className="flex items-start gap-2.5">
-                <span className="mt-0.5 text-sky-400">📍</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" strokeWidth="2" className="mt-0.5 shrink-0">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
                 <span>
                   <strong className="text-white">{t.chinaLabel}</strong> {t.chinaAddr}
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
-                <span className="mt-0.5 text-sky-400">📍</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" strokeWidth="2" className="mt-0.5 shrink-0">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
                 <span>
                   <strong className="text-white">{t.dhakaLabel}</strong> {t.dhakaAddr}
                 </span>
@@ -3703,32 +3757,38 @@ function OfficialFooter({ t }) {
             </ul>
           </div>
 
+          {/* Column 3: Official Websites with Icons */}
           <div>
             <h3 className="text-base font-extrabold text-white">{t.footerWebsites}</h3>
             <ul className="mt-3.5 space-y-2.5 text-xs font-bold text-slate-200">
-              <li>
-                <a href="https://www.squaremedtech.com" target="_blank" rel="noreferrer" className="hover:text-sky-300 hover:underline">
-                  www.squaremedtech.com
-                </a>
-              </li>
-              <li>
-                <a href="https://www.squaremedtrust.com" target="_blank" rel="noreferrer" className="hover:text-sky-300 hover:underline">
-                  www.squaremedtrust.com
-                </a>
-              </li>
-              <li>
-                <a href="https://www.squareadvisory.com" target="_blank" rel="noreferrer" className="hover:text-sky-300 hover:underline">
-                  www.squareadvisory.com
-                </a>
-              </li>
-              <li>
-                <a href="https://www.jnlsmt.org" target="_blank" rel="noreferrer" className="hover:text-sky-300 hover:underline">
-                  www.jnlsmt.org
-                </a>
-              </li>
+              {OFFICIAL_WEBSITES.map((site) => (
+                <li key={site.url}>
+                  <a
+                    href={site.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center gap-2 transition hover:text-sky-300"
+                  >
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#38BDF8"
+                      strokeWidth="2"
+                      className="shrink-0 transition-transform group-hover:scale-110"
+                    >
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                    </svg>
+                    <span className="group-hover:underline">{site.label}</span>
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
 
+          {/* Column 4: Quick Inquiry & Social Media Links */}
           <div>
             <h3 className="text-base font-extrabold text-white">{t.footerReady}</h3>
             <p className="mt-3 text-xs leading-relaxed text-slate-200">
@@ -3749,28 +3809,51 @@ function OfficialFooter({ t }) {
                     : "Hello SQUARE MEDTRUST, I would like to connect with your medical team."
                 )}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="shrink-0 rounded-full bg-[#1557C0] px-4 py-2 text-xs font-extrabold text-white transition hover:bg-sky-500"
               >
                 {t.contactBtn}
               </a>
             </div>
+
+            {/* Social Media Links (Facebook, YouTube & future links) */}
+            <div className="mt-4 flex flex-wrap items-center gap-2.5">
+              {SOCIAL_LINKS.map((item) => (
+                <a
+                  key={item.name}
+                  href={item.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={item.name}
+                  className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-bold text-slate-100 transition hover:border-sky-400/50 hover:bg-white/10 hover:text-white"
+                >
+                  {item.icon}
+                  <span>{item.label}</span>
+                </a>
+              ))}
+            </div>
           </div>
         </div>
       </div>
 
+      {/* Bottom Copyright Bar */}
       <div className="relative border-t border-white/10 bg-[#081A38] px-4 py-3.5 text-xs text-slate-300 sm:px-8">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 sm:flex-row">
           <span>{t.copyright}</span>
-          <a href={WA} target="_blank" rel="noreferrer" className="font-bold text-sky-300 hover:underline">
-            {t.waSupport}
+          <a
+            href={WA}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 font-bold text-sky-300 hover:underline"
+          >
+            <WaGlyph size={15} />
+            <span>{t.waSupport}</span>
           </a>
         </div>
       </div>
     </footer>
   );
 }
-
 /* ---------- Main App ---------- */
 export default function App() {
   const [lang, setLang] = useState("EN");
