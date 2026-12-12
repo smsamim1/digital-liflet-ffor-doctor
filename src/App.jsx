@@ -26,7 +26,7 @@ const TRANSLATIONS = {
       partners: "Partners",
       blogs: "Blogs",
     },
-    heroTitle: "Advancing Medical Innovation & Global Healthcare Excellence",
+    heroTitle: "International Medical Training & Mentorship",
     heroSub:
       "Uniting multidisciplinary clinicians, biomedical engineers, and premier clinical institutions to deliver trusted patient care and medical research.",
     teamBadge: "OUR MULTIDISCIPLINARY TEAM",
@@ -195,6 +195,7 @@ const TRANSLATIONS = {
     dhakaAddr:
       "Room No: 4, Level 11, Medona Tower, 28 Mohakhali C/A, Dhaka, Bangladesh, Postal Code: 1213.",
     footerWebsites: "Official Websites",
+    followUs: "Follow Us",
     footerReady: "Are You Ready To Start ?",
     footerReadySub:
       "For medical case evaluations, hospital referrals, or doctor training inquiries, connect with our team directly:",
@@ -214,7 +215,7 @@ const TRANSLATIONS = {
       partners: "পার্টনার",
       blogs: "ব্লগ",
     },
-    heroTitle: "আধুনিক মেডিকেল উদ্ভাবন ও বিশ্বমানের চিকিৎসাসেবায় আস্থার প্রতীক",
+    heroTitle: "আন্তর্জাতিক মেডিকেল প্রশিক্ষণ ও মেন্টরশিপ",
     heroSub:
       "অভিজ্ঞ চিকিৎসক, বায়োমেডিকেল ইঞ্জিনিয়ার এবং শীর্ষস্থানীয় হাসপাতালের সমন্বয়ে নির্ভরযোগ্য চিকিৎসাসেবা ও ক্লিনিক্যাল গবেষণা।",
     teamBadge: "আমাদের মাল্টিডিসিপ্লিনারি টিম",
@@ -382,7 +383,8 @@ const TRANSLATIONS = {
     dhakaLabel: "ঢাকা অফিস:",
     dhakaAddr:
       "রুম নং: ৪, লেভেল ১১, মেডোনা টাওয়ার, ২৮ মহাখালী বা/এ, ঢাকা, বাংলাদেশ, পোস্টাল কোড: ১২১৩।",
-    footerWebsites: "অফিশিয়াল ওয়েবসাইট",
+    footerWebsites: "অফিশিয়াল ওয়েবসাইটসমূহ",
+    followUs: "অনুসরণ করুন",
     footerReady: "আপনি কি শুরু করতে প্রস্তুত ?",
     footerReadySub:
       "মেডিকেল কেস মূল্যায়ন, হাসপাতাল রেফারেল বা চিকিৎসক প্রশিক্ষণের তথ্যের জন্য সরাসরি যোগাযোগ করুন:",
@@ -402,7 +404,7 @@ const TRANSLATIONS = {
       partners: "合作伙伴",
       blogs: "医学资讯",
     },
-    heroTitle: "推动医疗科技创新，赋能全球卓越临床诊疗",
+    heroTitle: "国际医学培训与临床导师指导",
     heroSub:
       "汇聚多学科临床专家、生物医学工程师与顶尖医疗机构，提供值得信赖的国际患者诊疗与医学研究服务。",
     teamBadge: "多学科专业团队",
@@ -571,6 +573,7 @@ const TRANSLATIONS = {
     dhakaAddr:
       "孟加拉国达卡市 Mohakhali 商业区 28 号 Medona Tower 11楼 4室，邮编：1213。",
     footerWebsites: "官方网站",
+    followUs: "关注我们",
     footerReady: "准备好开启合作或咨询了吗？",
     footerReadySub:
       "如需病例评估、医院转诊或国际医生培训咨询，请直接联系我们的团队：",
@@ -590,7 +593,7 @@ const TRANSLATIONS = {
       partners: "Mitra",
       blogs: "Blog",
     },
-    heroTitle: "Memajukan Inovasi Medis & Keunggulan Layanan Kesehatan Global",
+    heroTitle: "Pelatihan & Pendampingan Medis Internasional",
     heroSub:
       "Menyatukan dokter spesialis multidisiplin, insinyur biomedis, dan rumah sakit terkemuka untuk perawatan pasien yang terpercaya.",
     teamBadge: "TIM MULTIDISIPLIN KAMI",
@@ -759,6 +762,7 @@ const TRANSLATIONS = {
     dhakaAddr:
       "Ruang No: 4, Lantai 11, Medona Tower, 28 Mohakhali C/A, Dhaka, Bangladesh, Kode Pos: 1213.",
     footerWebsites: "Situs Web Resmi",
+    followUs: "Ikuti Kami",
     footerReady: "Apakah Anda Siap Memulai ?",
     footerReadySub:
       "Untuk evaluasi kasus medis, rujukan rumah sakit, atau pertanyaan pelatihan dokter, hubungi tim kami:",
@@ -778,7 +782,7 @@ const TRANSLATIONS = {
       partners: "भागीदार",
       blogs: "ब्लॉग",
     },
-    heroTitle: "चिकित्सा नवाचार और वैश्विक स्वास्थ्य सेवा उत्कृष्टता को आगे बढ़ाना",
+    heroTitle: "अंतर्राष्ट्रीय चिकित्सा प्रशिक्षण और मेंटरशिप",
     heroSub:
       "विश्वसनीय रोगी देखभाल और नैदानिक अनुसंधान प्रदान करने के लिए बहु-विषयक डॉक्टरों, इंजीनियरों और प्रमुख अस्पतालों का संगम।",
     teamBadge: "हमारी बहु-विषयक टीम",
@@ -947,6 +951,7 @@ const TRANSLATIONS = {
     dhakaAddr:
       "रूम नंबर: 4, लेवल 11, मेडोना टावर, 28 मोहाखाली C/A, ढाका, बांग्लादेश, पोस्टल कोड: 1213।",
     footerWebsites: "आधिकारिक वेबसाइटें",
+    followUs: "हमें फॉलो करें",
     footerReady: "क्या आप शुरू करने के लिए तैयार हैं ?",
     footerReadySub:
       "चिकित्सा केस मूल्यांकन, अस्पताल रेफरल या डॉक्टर प्रशिक्षण जानकारी के लिए सीधे हमारी टीम से जुड़ें:",
@@ -966,7 +971,7 @@ const TRANSLATIONS = {
       partners: "Партнёры",
       blogs: "Блог",
     },
-    heroTitle: "Развитие медицинских инноваций и мирового здравоохранения",
+    heroTitle: "Международное медицинское обучение и наставничество",
     heroSub:
       "Объединяя врачей разных специальностей, биомедицинских инженеров и ведущие клиники для надёжной медицинской помощи и клинических исследований.",
     teamBadge: "НАША МУЛЬТИДИСЦИПЛИНАРНАЯ КОМАНДА",
@@ -1135,6 +1140,7 @@ const TRANSLATIONS = {
     dhakaAddr:
       "Офис № 4, 11 этаж, Medona Tower, 28 Mohakhali C/A, Дакка, Бангладеш, индекс: 1213.",
     footerWebsites: "Официальные сайты",
+    followUs: "Подписывайтесь на нас",
     footerReady: "Готовы начать сотрудничество ?",
     footerReadySub:
       "Для оценки медицинских документов, направления в клинику или записи на обучение свяжитесь с нами:",
@@ -1154,7 +1160,7 @@ const TRANSLATIONS = {
       partners: "Partenaires",
       blogs: "Blog",
     },
-    heroTitle: "Faire progresser l'innovation médicale et l'excellence des soins mondiaux",
+    heroTitle: "Formation Médicale Internationale & Mentorat",
     heroSub:
       "Réunir des cliniciens multidisciplinaires, des ingénieurs biomédicaux et des institutions hospitalières de premier plan pour des soins fiables et la recherche clinique.",
     teamBadge: "NOTRE ÉQUIPE MULTIDISCIPLINAIRE",
@@ -1323,6 +1329,7 @@ const TRANSLATIONS = {
     dhakaAddr:
       "Bureau N° 4, Niveau 11, Medona Tower, 28 Mohakhali C/A, Dacca, Bangladesh, Code postal : 1213.",
     footerWebsites: "Sites Web Officiels",
+    followUs: "Suivez-nous",
     footerReady: "Êtes-vous prêt à commencer ?",
     footerReadySub:
       "Pour une évaluation médicale, une orientation hospitalière ou une formation médicale, contactez notre équipe :",
@@ -1342,7 +1349,7 @@ const TRANSLATIONS = {
       partners: "الشركاء",
       blogs: "المدونة",
     },
-    heroTitle: "الارتقاء بالابتكار الطبي والتميز في الرعاية الصحية العالمية",
+    heroTitle: "التدريب الطبي الدولي والإرشاد السريري",
     heroSub:
       "نجمع نخبة الأطباء متعددي التخصصات ومهندسي الطب الحيوي والمؤسسات الطبية الرائدة لتقديم رعاية موثوقة وأبحاث سريرية متقدمة.",
     teamBadge: "فريقنا متعدد التخصصات",
@@ -1511,6 +1518,7 @@ const TRANSLATIONS = {
     dhakaAddr:
       "غرفة رقم 4، الطابق 11، برج ميدونا، 28 موهاخالي، دكا، بنغلاديش، الرمز البريدي: 1213.",
     footerWebsites: "المواقع الإلكترونية الرسمية",
+    followUs: "تابعنا",
     footerReady: "هل أنت مستعد للبدء ؟",
     footerReadySub:
       "لتقييم الحالات الطبية أو الإحالة للمستشفيات أو الاستفسار عن تدريب الأطباء، تواصل مع فريقنا مباشرة:",
@@ -1666,7 +1674,6 @@ function AutoTrimmedLogo({ src, alt, boxClass, wideScale = false }) {
   );
 }
 
-
 /* Square MedTrust Navbar & Footer Logo */
 function SquareMedtechNavbarLogo({ className = "h-7 w-auto sm:h-8" }) {
   const logoPath = "/logos/square-medtrust.png";
@@ -1685,9 +1692,7 @@ function SquareMedtechNavbarLogo({ className = "h-7 w-auto sm:h-8" }) {
         const ctx = canvas.getContext("2d");
         ctx.drawImage(img, 0, 0);
 
-        const imgData = ctx.getImageData(
-          0, 0, canvas.width, canvas.height
-        );
+        const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
         const d = imgData.data;
 
         for (let i = 0; i < d.length; i += 4) {
@@ -1711,7 +1716,6 @@ function SquareMedtechNavbarLogo({ className = "h-7 w-auto sm:h-8" }) {
 
         ctx.putImageData(imgData, 0, 0);
         setProcessedSrc(canvas.toDataURL("image/png"));
-
       } catch {
         setProcessedSrc(logoPath);
       }
@@ -1730,7 +1734,6 @@ function SquareMedtechNavbarLogo({ className = "h-7 w-auto sm:h-8" }) {
     />
   );
 }
-
 
 /* Double-Beat Heartbeat ECG Section Divider */
 function HeartbeatDivider({ bg = "bg-white" }) {
@@ -2493,9 +2496,8 @@ const OFFICIAL_WEBSITES = [
   { label: "www.squareadvisory.com", url: "https://www.squareadvisory.com" },
   { label: "www.jnlsmt.org", url: "https://www.jnlsmt.org" },
   { label: "www.squareedutrust.com", url: "https://www.squareedutrust.com" },
-  { label: "www.greatesquare.com", url: "https://www.greatesquare.com" },
+  { label: "www.greatsquare.com", url: "https://www.greatsquare.com" },
 ];
-
 
 /* ---------- Official Footer - Four Columns ---------- */
 function OfficialFooter({ t }) {
@@ -2526,7 +2528,6 @@ function OfficialFooter({ t }) {
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[1.1fr_1.3fr_1fr_0.9fr]">
           {/* Column 1: Company Information */}
           <div>
-            {/* এখানে SquareMedtrustNavbarLogo এর বদলে SquareMedtechNavbarLogo হবে */}
             <SquareMedtechNavbarLogo className="h-9 w-auto" />
 
             <p className="mt-4 text-xs font-extrabold uppercase leading-relaxed tracking-wider text-slate-200">
@@ -2617,7 +2618,7 @@ function OfficialFooter({ t }) {
           {/* Column 4: Social Media Only */}
           <div>
             <h3 className="text-base font-extrabold text-white">
-              Follow Us
+              {t.followUs}
             </h3>
 
             <div className="mt-3.5 flex flex-col items-start gap-3">
@@ -2657,7 +2658,6 @@ function OfficialFooter({ t }) {
     </footer>
   );
 }
-
 
 /* ---------- Main App ---------- */
 export default function App() {
