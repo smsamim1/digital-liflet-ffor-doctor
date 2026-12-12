@@ -2989,7 +2989,7 @@ function MedtrustCoreWings({ t, onExploreDoctors }) {
 /* ---------- 5. International Doctors Care ---------- */
 function InternationalDoctorsCareSection({ t }) {
   const [activeTab, setActiveTab] = useState("A");
-  const [selectedDuration, setSelectedDuration] = useState("1m");
+  const [selectedDuration, setSelectedDuration] = useState("1w");
   const [activeStepIdx, setActiveStepIdx] = useState(-1);
 
   const sectionRef = useRef(null);
