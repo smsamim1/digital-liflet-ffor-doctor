@@ -268,7 +268,7 @@ const TRANSLATIONS = {
       "আমাদের টিমের ক্লিনিক্যাল গবেষণা, রেগুলেটরি অ্যাফেয়ার্স, মেডিকেল ডেটা ম্যানেজমেন্ট এবং সরাসরি রোগী পরিচর্যার সম্মিলিত অভিজ্ঞতা বিশ্বমানের চিকিৎসা সমাধানে ভূমিকা রাখছে।",
     specialties: [
       [
-        "কার্ডিওভাসকুলার মেডিসিন (ক্যাথ-ল্যাব বিশেষায়িত)",
+        "কার্ডিওভাসকুলার মেডিসিন",
         "আল্ট্রা-সোনোগ্রাফি",
         "ডেন্টিস্ট্রি (দন্ত চিকিৎসা)",
       ],
@@ -499,7 +499,7 @@ const TRANSLATIONS = {
       "我们的团队融合了临床研究、医疗法规事务、医学数据管理及一线临床诊疗经验，持续专注于医疗创新与实际临床解决方案。",
     specialties: [
       [
-        "心血管内科（导管室介入专科）",
+        "心血管内科",
         "医学超声诊断科",
         "口腔医学科",
       ],
@@ -1654,7 +1654,7 @@ const TRANSLATIONS = {
       "يجمع فريقنا بين الخبرة العملية في الأبحاث السريرية، والشؤون التنظيمية، وإدارة البيانات الطبية، والرعاية المباشرة للمرضى.",
     specialties: [
       [
-        "طب القلب والأوعية الدموية (قسطرة القلب)",
+        "طب القلب والأوعية الدموية ",
         "التصوير بالموجات فوق الصوتية",
         "طب وجراحة الأسنان",
       ],
@@ -3698,11 +3698,11 @@ const SOCIAL_LINKS = [
 const OFFICIAL_WEBSITES = [
   { label: "www.squaremedtech.com", url: "https://www.squaremedtech.com" },
   { label: "www.squaremedtrust.com", url: "https://www.squaremedtrust.com" },
-  { label: "www.squareadvisory.com", url: "https://www.squareadvisory.com" },
+  { label: "www.squareadvisory.org", url: "https://www.squareadvisory.org" },
   { label: "www.jnlsmt.org", url: "https://www.jnlsmt.org" },
   { label: "www.squareedutrust.com", url: "https://www.squareedutrust.com" },
-  { label: "www.greatsquare.com", url: "https://www.greatsquare.com" },
-]
+  { label: "www.greatsquaremed.com", url: "https://www.greatsquaremed.com" },
+];
 
 /* ---------- Official Footer - Four Columns ---------- */
 function OfficialFooter({ t }) {
